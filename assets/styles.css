@@ -1006,3 +1006,42 @@ footer{view-transition-name:mt-foot}
 
 /* === paleta "feniks" - ciemniejszy beż maślany + stonowany pomarańcz (override wygrywający) === */
 :root{--accent:#B55A22;--accent-d:#8E4315;--accent-soft:rgba(181,90,34,0.12);--paper:#F0E6D2;--paper-2:#E8DAC0;--paper-3:#DFCEB0;--card:#FCF8EF;--dark:#261D14;--ink:#2A211A;--ink-soft:#3E3125;--muted:#6B5E4F;--line:rgba(42,33,26,.14);}
+
+
+/* === DOWÓD Z GOOGLE (rozbudowany trust-bar): karta oceny + realne cytaty opinii ===
+   Sam pill "Ocena 5,0 - 11 opinii" zostawiał pusty pas; teraz ta sama informacja
+   niesie realne cytaty z wizytówki, więc pasmo pracuje sprzedażowo. */
+.google-proof{background:var(--paper-2)}
+.google-proof .wrap{display:block;padding-block:var(--space-9)}
+.gp-grid{display:grid;grid-template-columns:minmax(13rem,17rem) 1fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:start}
+.gp-score{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);
+  padding:var(--space-6);text-align:center;position:relative;box-shadow:0 1px 0 rgba(42,33,26,.04)}
+.gp-score::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--accent);
+  border-radius:var(--r-md) var(--r-md) 0 0}
+.gp-src{display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.gp-num{font-family:var(--font-display);font-weight:800;font-size:clamp(3.2rem,6vw,4.4rem);line-height:1;
+  color:var(--ink);margin-top:.4rem;font-variant-numeric:tabular-nums}
+.gp-stars{display:flex;justify-content:center;gap:.18rem;color:var(--accent-d);margin-top:.5rem}
+.gp-count{margin:.55rem 0 0;color:var(--muted);font-size:var(--text-sm)}
+.gp-link{display:inline-block;margin-top:var(--space-4);font-weight:700;font-size:var(--text-sm);color:var(--accent-d)}
+.gp-link:hover{color:var(--ink)}
+.gp-head h2{margin:.3rem 0 0}
+.gp-cards .opinie-grid{grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:var(--space-5);margin-top:var(--space-6)}
+.gp-cards .op-card{background:var(--card);border-radius:var(--r-md);padding:var(--space-5);gap:var(--space-2)}
+.gp-cards blockquote{font-size:var(--text-sm);line-height:1.65}
+.gp-cards blockquote::before{content:"\201E"}
+.gp-cards blockquote::after{content:"\201D"}
+.gp-cards .op-autor{margin-top:auto;padding-top:var(--space-2)}
+.op-src{display:block;font-family:var(--font-body);font-weight:500;font-size:.72rem;text-transform:uppercase;
+  letter-spacing:.08em;color:var(--muted);margin-top:.2rem}
+@media(max-width:860px){
+  .gp-grid{grid-template-columns:1fr}
+  .gp-score{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.2rem 1.2rem;text-align:left;padding:var(--space-5)}
+  .gp-score .gp-src{grid-column:2}
+  .gp-num{grid-row:1/4;grid-column:1;align-self:center;margin-top:0}
+  .gp-stars{justify-content:flex-start;grid-column:2;margin-top:.2rem}
+  .gp-count{grid-column:2}
+  .gp-link{grid-column:1/3;margin-top:var(--space-3)}
+}
+
+.op-star{display:flex;gap:.14rem;color:var(--accent-d)}
