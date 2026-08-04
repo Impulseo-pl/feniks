@@ -7,8 +7,8 @@
 :root{
   /* PALETA "feniks" - ciemniejszy beż maślany + stonowany pomarańcz */
   --paper:#F0E6D2;          /* główne tło - ciepły beż z maselkową żółcią */
-  --paper-2:#E8DAC0;        /* sekcje alternatywne - beż ciemniejszy */
-  --paper-3:#DFCEB0;        /* delikatne wypełnienia */
+  --paper-2:#EBDFC6;        /* sekcje alternatywne - ledwo ciemniejsze od beżu */
+  --paper-3:#E4D6BC;        /* delikatne wypełnienia */
   --card:#FCF8EF;           /* karty/formularze - kremowy, cieplejszy niż biel */
   --ink:#2A211A;            /* tekst główny - ciepły grafit */
   --ink-soft:#3E3125;       /* nagłówki drugorzędne */
@@ -1005,7 +1005,7 @@ footer{view-transition-name:mt-foot}
 
 
 /* === paleta "feniks" - ciemniejszy beż maślany + stonowany pomarańcz (override wygrywający) === */
-:root{--accent:#B55A22;--accent-d:#8E4315;--accent-soft:rgba(181,90,34,0.12);--paper:#F0E6D2;--paper-2:#E8DAC0;--paper-3:#DFCEB0;--card:#FCF8EF;--dark:#261D14;--ink:#2A211A;--ink-soft:#3E3125;--muted:#6B5E4F;--line:rgba(42,33,26,.14);}
+:root{--accent:#B55A22;--accent-d:#8E4315;--accent-soft:rgba(181,90,34,0.12);--paper:#F0E6D2;--paper-2:#EBDFC6;--paper-3:#E4D6BC;--card:#FCF8EF;--dark:#261D14;--ink:#2A211A;--ink-soft:#3E3125;--muted:#6B5E4F;--line:rgba(42,33,26,.14);}
 
 
 /* === DOWÓD Z GOOGLE (rozbudowany trust-bar): karta oceny + realne cytaty opinii ===
