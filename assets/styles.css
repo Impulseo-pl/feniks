@@ -5,18 +5,19 @@
    ============================================================ */
 
 :root{
-  /* PALETA "feniks" - bardzo stonowana: ciepły popiół + przygaszony żar */
-  --paper:#F7F5F3;          /* główne tło - ciepła kość */
-  --paper-2:#EDE8E4;        /* sekcje alternatywne - jasny popiół */
-  --paper-3:#E6E0DB;        /* delikatne wypełnienia */
-  --ink:#241E1B;            /* tekst główny - ciepły grafit */
-  --ink-soft:#3A302B;       /* nagłówki drugorzędne */
-  --muted:#6F645D;          /* tekst poboczny */
-  --line:rgba(36,30,27,.12);/* hairline */
-  --accent:#9E4B33;         /* przygaszony żar (ceglana rdza) - jedyny akcent */
-  --accent-d:#7A3522;
-  --accent-soft:rgba(158,75,51,.10);
-  --dark:#221C19;           /* sekcje ciemne (stopka/CTA) - ciemny popiół */
+  /* PALETA "feniks" - ciemniejszy beż maślany + stonowany pomarańcz */
+  --paper:#F0E6D2;          /* główne tło - ciepły beż z maselkową żółcią */
+  --paper-2:#E8DAC0;        /* sekcje alternatywne - beż ciemniejszy */
+  --paper-3:#DFCEB0;        /* delikatne wypełnienia */
+  --card:#FCF8EF;           /* karty/formularze - kremowy, cieplejszy niż biel */
+  --ink:#2A211A;            /* tekst główny - ciepły grafit */
+  --ink-soft:#3E3125;       /* nagłówki drugorzędne */
+  --muted:#6B5E4F;          /* tekst poboczny */
+  --line:rgba(42,33,26,.14);/* hairline */
+  --accent:#B55A22;         /* stonowany pomarańcz (żar feniksa) - jedyny akcent */
+  --accent-d:#8E4315;
+  --accent-soft:rgba(181,90,34,.12);
+  --dark:#261D14;           /* sekcje ciemne (stopka/CTA) - ciemny palony brąz */
 
   /* ODSTĘPY — skala 4/8 */
   --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px;
@@ -103,7 +104,7 @@ p{max-width:65ch}
 .btn-accent:active{transform:translateY(0);box-shadow:var(--sh-sm)}
 .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn-ghost:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
-.btn-light{background:#fff;color:var(--ink);box-shadow:var(--sh-sm)}
+.btn-light{background:var(--card);color:var(--ink);box-shadow:var(--sh-sm)}
 .btn-light:hover{transform:translateY(-2px);box-shadow:var(--sh-md)}
 .btn .arr{transition:transform var(--dur) var(--ease)}
 .btn:hover .arr{transform:translateX(4px)}
@@ -220,7 +221,7 @@ p{max-width:65ch}
 
 /* ---------- SERVICES (zakres) ---------- */
 .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--space-5)}
-.svc{background:#fff;border:var(--hairline);border-radius:var(--r-md);padding:var(--space-7) var(--space-6);
+.svc{background:var(--card);border:var(--hairline);border-radius:var(--r-md);padding:var(--space-7) var(--space-6);
   transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),border-color var(--dur) var(--ease);
   position:relative;overflow:hidden}
 .svc::before{content:"";position:absolute;left:0;top:0;width:3px;height:0;background:var(--accent);transition:height var(--dur) var(--ease)}
@@ -279,7 +280,7 @@ p{max-width:65ch}
 /* ---------- TRUST / WIARYGODNOŚĆ ---------- */
 .trust{background:var(--paper-2)}
 .trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-5);margin-top:var(--space-7)}
-.trust-card{background:#fff;border-radius:var(--r-md);padding:var(--space-7) var(--space-6);box-shadow:var(--sh-sm);border-top:3px solid var(--accent)}
+.trust-card{background:var(--card);border-radius:var(--r-md);padding:var(--space-7) var(--space-6);box-shadow:var(--sh-sm);border-top:3px solid var(--accent)}
 .trust-card .big{font-family:var(--font-display);font-size:clamp(1.8rem,1.3rem + 1.6vw,2.6rem);font-weight:800;letter-spacing:-.02em;color:var(--ink);line-height:1}
 .trust-card h3{font-size:1.12rem;margin:var(--space-3) 0 var(--space-2)}
 .trust-card p{color:var(--muted);font-size:var(--text-base);line-height:1.55}
@@ -303,12 +304,12 @@ p{max-width:65ch}
 .info-row .val{font-weight:600;font-size:var(--text-base);margin-top:2px}
 .info-row a.val:hover{color:var(--accent)}
 .map{border:none;border-radius:var(--r-lg);box-shadow:var(--sh-md);width:100%;height:100%;min-height:380px;filter:grayscale(.2) contrast(1.02)}
-.form{background:#fff;border:var(--hairline);border-radius:var(--r-lg);padding:clamp(24px,3vw,40px);box-shadow:var(--sh-sm)}
+.form{background:var(--card);border:var(--hairline);border-radius:var(--r-lg);padding:clamp(24px,3vw,40px);box-shadow:var(--sh-sm)}
 .form .fld{margin-bottom:var(--space-5)}
 .form label{display:block;font-size:var(--text-sm);font-weight:600;margin-bottom:var(--space-2)}
 .form input,.form textarea{width:100%;font-family:inherit;font-size:var(--text-base);color:var(--ink);
   padding:var(--space-4);border:var(--hairline);border-radius:var(--r-sm);background:var(--paper);transition:border-color var(--dur)}
-.form input:focus,.form textarea:focus{outline:none;border-color:var(--accent);background:#fff}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--accent);background:var(--card)}
 .form textarea{resize:vertical;min-height:120px}
 .form .note{font-size:var(--text-sm);color:var(--muted);margin-top:var(--space-3)}
 
@@ -1003,5 +1004,5 @@ footer{view-transition-name:mt-foot}
 /* === /HERO-FIT === */
 
 
-/* === paleta "feniks" - stonowany żar + popiół (override wygrywający) === */
-:root{--accent:#9E4B33;--accent-d:#7A3522;--accent-soft:rgba(158,75,51,0.10);--paper:#F7F5F3;--paper-2:#EDE8E4;--paper-3:#E6E0DB;}
+/* === paleta "feniks" - ciemniejszy beż maślany + stonowany pomarańcz (override wygrywający) === */
+:root{--accent:#B55A22;--accent-d:#8E4315;--accent-soft:rgba(181,90,34,0.12);--paper:#F0E6D2;--paper-2:#E8DAC0;--paper-3:#DFCEB0;--card:#FCF8EF;--dark:#261D14;--ink:#2A211A;--ink-soft:#3E3125;--muted:#6B5E4F;--line:rgba(42,33,26,.14);}
