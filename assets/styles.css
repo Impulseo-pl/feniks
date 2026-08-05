@@ -1045,3 +1045,24 @@ footer{view-transition-name:mt-foot}
 }
 
 .op-star{display:flex;gap:.14rem;color:var(--accent-d)}
+
+
+/* === PASMO „ŻAR" (od paska obietnic po proces) - własna, cieplejsza kolorystyka ===
+   Trzy sekcje pod hero (obietnice → dowód z Google → proces) jechały na tym samym
+   --paper-2 co reszta stron: jeden długi, płaski pas piasku. Dostają teraz własny,
+   stonowany kolor z cieplejszym, bardziej pomarańczowym podkładem (żar feniksa),
+   spięty u góry i u dołu włoskową kreską w akcencie - czyta się jak JEDEN celowy
+   panel, a nie trzy przypadkowo tak samo pomalowane sekcje.
+   Ciemniejsze tło = ciemniejszy tekst poboczny (--muted lokalnie), żeby kontrast
+   małych liter został powyżej 4.5:1 (na #EBD5B6 stary #6B5E4F dawał 4.4:1). */
+:root{
+  --band:#EBD5B6;              /* pasmo - ciepły piasek z pomarańczowym podkładem */
+  --band-edge:rgba(181,90,34,.26);
+  --band-muted:#5C4F41;
+}
+.fach-promise,
+.google-proof,
+.proces{background:var(--band);--muted:var(--band-muted)}
+.fach-promise{border-top:1px solid var(--band-edge)}
+.proces{border-bottom:1px solid var(--band-edge)}
+.proces-line li::after{box-shadow:0 0 0 4px var(--band)}
